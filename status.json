@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-03T00:00:24.582Z",
+  "time": "2026-12-04T00:00:26.681Z",
   "platforms": [
     {
       "name": "今日头条",
@@ -27,21 +27,24 @@
     },
     {
       "name": "B站",
-      "ok": true,
-      "items": 30,
-      "tries": 3
+      "ok": false,
+      "items": 0,
+      "tries": 3,
+      "err": "HTTP 500"
     },
     {
       "name": "财联社",
-      "ok": true,
-      "items": 13,
-      "tries": 3
+      "ok": false,
+      "items": 0,
+      "tries": 3,
+      "err": "HTTP 500"
     },
     {
       "name": "凤凰网",
-      "ok": true,
-      "items": 12,
-      "tries": 3
+      "ok": false,
+      "items": 0,
+      "tries": 3,
+      "err": "HTTP 500"
     },
     {
       "name": "贴吧",
@@ -52,43 +55,52 @@
     },
     {
       "name": "微博",
-      "ok": true,
-      "items": 30,
-      "tries": 3
+      "ok": false,
+      "items": 0,
+      "tries": 3,
+      "err": "HTTP 500"
     },
     {
       "name": "抖音",
-      "ok": true,
-      "items": 30,
-      "tries": 3
+      "ok": false,
+      "items": 0,
+      "tries": 3,
+      "err": "HTTP 500"
     },
     {
       "name": "知乎",
-      "ok": true,
-      "items": 20,
-      "tries": 3
+      "ok": false,
+      "items": 0,
+      "tries": 3,
+      "err": "HTTP 500"
     }
   ],
   "failed": [
-    "贴吧"
+    "B站",
+    "财联社",
+    "凤凰网",
+    "贴吧",
+    "微博",
+    "抖音",
+    "知乎"
   ],
-  "hotTotal": 225,
-  "matched": 58,
+  "hotTotal": 90,
+  "matched": 24,
   "groups": [
-    "中国:19",
-    "英伟达:13",
-    "华为:8",
-    "DeepSeek:6",
-    "东亚:5",
-    "比亚迪:4",
-    "北美:3",
+    "中国:12",
+    "英伟达:4",
+    "东亚:3",
+    "航天:3",
+    "华为:2",
+    "北美:2",
+    "DeepSeek:1",
+    "Claude:1",
     "芯片:1",
-    "特斯拉:1",
-    "OpenAI:1"
+    "特斯拉:1"
   ],
   "pushed": {
-    "ok": 2,
-    "total": 2
+    "ok": 1,
+    "total": 1
   },
   "pages": {
     "ok": true
