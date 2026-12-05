@@ -1,57 +1,57 @@
 {
-  "time": "2026-12-04T00:00:26.681Z",
+  "time": "2026-12-05T00:00:25.886Z",
   "platforms": [
     {
       "name": "今日头条",
-      "ok": true,
-      "items": 30,
-      "tries": 1
+      "ok": false,
+      "items": 0,
+      "tries": 3,
+      "err": "HTTP 500"
     },
     {
       "name": "百度",
+      "ok": false,
+      "items": 0,
+      "tries": 3,
+      "err": "HTTP 500"
+    },
+    {
+      "name": "华尔街见闻",
+      "ok": false,
+      "items": 0,
+      "tries": 3,
+      "err": "HTTP 500"
+    },
+    {
+      "name": "澎湃新闻",
+      "ok": false,
+      "items": 0,
+      "tries": 3,
+      "err": "HTTP 500"
+    },
+    {
+      "name": "B站",
       "ok": true,
       "items": 30,
       "tries": 1
     },
     {
-      "name": "华尔街见闻",
-      "ok": true,
-      "items": 10,
-      "tries": 1
-    },
-    {
-      "name": "澎湃新闻",
-      "ok": true,
-      "items": 20,
-      "tries": 1
-    },
-    {
-      "name": "B站",
-      "ok": false,
-      "items": 0,
-      "tries": 3,
-      "err": "HTTP 500"
-    },
-    {
       "name": "财联社",
-      "ok": false,
-      "items": 0,
-      "tries": 3,
-      "err": "HTTP 500"
+      "ok": true,
+      "items": 13,
+      "tries": 1
     },
     {
       "name": "凤凰网",
-      "ok": false,
-      "items": 0,
-      "tries": 3,
-      "err": "HTTP 500"
+      "ok": true,
+      "items": 12,
+      "tries": 1
     },
     {
       "name": "贴吧",
-      "ok": false,
-      "items": 0,
-      "tries": 3,
-      "err": "HTTP 500"
+      "ok": true,
+      "items": 30,
+      "tries": 1
     },
     {
       "name": "微博",
@@ -76,27 +76,27 @@
     }
   ],
   "failed": [
-    "B站",
-    "财联社",
-    "凤凰网",
-    "贴吧",
+    "今日头条",
+    "百度",
+    "华尔街见闻",
+    "澎湃新闻",
     "微博",
     "抖音",
     "知乎"
   ],
-  "hotTotal": 90,
-  "matched": 24,
+  "hotTotal": 85,
+  "matched": 18,
   "groups": [
-    "中国:12",
-    "英伟达:4",
-    "东亚:3",
+    "英伟达:5",
+    "中国:4",
     "航天:3",
-    "华为:2",
-    "北美:2",
-    "DeepSeek:1",
-    "Claude:1",
+    "北美:3",
+    "俄罗斯:2",
     "芯片:1",
-    "特斯拉:1"
+    "黑神话悟空:1",
+    "特斯拉:1",
+    "自动驾驶:1",
+    "华为:1"
   ],
   "pushed": {
     "ok": 1,
