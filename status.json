@@ -1,29 +1,29 @@
 {
-  "time": "2026-12-10T00:00:26.782Z",
+  "time": "2026-12-11T00:00:24.442Z",
   "platforms": [
     {
       "name": "今日头条",
       "ok": true,
       "items": 30,
-      "tries": 2
+      "tries": 1
     },
     {
       "name": "百度",
       "ok": true,
       "items": 30,
-      "tries": 2
+      "tries": 1
     },
     {
       "name": "华尔街见闻",
       "ok": true,
       "items": 10,
-      "tries": 2
+      "tries": 1
     },
     {
       "name": "澎湃新闻",
       "ok": true,
       "items": 20,
-      "tries": 2
+      "tries": 1
     },
     {
       "name": "B站",
@@ -33,9 +33,10 @@
     },
     {
       "name": "财联社",
-      "ok": true,
-      "items": 13,
-      "tries": 3
+      "ok": false,
+      "items": 0,
+      "tries": 3,
+      "err": "HTTP 500"
     },
     {
       "name": "凤凰网",
@@ -45,15 +46,16 @@
     },
     {
       "name": "贴吧",
-      "ok": true,
-      "items": 30,
-      "tries": 3
+      "ok": false,
+      "items": 0,
+      "tries": 3,
+      "err": "HTTP 500"
     },
     {
       "name": "微博",
       "ok": true,
       "items": 30,
-      "tries": 1
+      "tries": 3
     },
     {
       "name": "抖音",
@@ -68,20 +70,23 @@
       "tries": 3
     }
   ],
-  "failed": [],
-  "hotTotal": 255,
-  "matched": 49,
+  "failed": [
+    "财联社",
+    "贴吧"
+  ],
+  "hotTotal": 212,
+  "matched": 37,
   "groups": [
-    "中国:20",
-    "北美:9",
-    "三体/流浪地球:6",
+    "中国:18",
     "英伟达:6",
-    "东亚:4",
-    "光伏:3",
-    "腾讯:2",
-    "俄罗斯:2",
+    "北美:5",
+    "自动驾驶:3",
+    "DeepSeek:2",
     "特斯拉:2",
-    "字节跳动:1"
+    "三体/流浪地球:2",
+    "字节跳动:2",
+    "芯片:1",
+    "东亚:1"
   ],
   "pushed": {
     "ok": 2,
