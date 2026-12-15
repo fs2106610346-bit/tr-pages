@@ -1,53 +1,56 @@
 {
-  "time": "2026-12-14T00:00:18.828Z",
+  "time": "2026-12-15T00:00:24.907Z",
   "platforms": [
     {
       "name": "今日头条",
       "ok": true,
       "items": 30,
-      "tries": 1
+      "tries": 3
     },
     {
       "name": "百度",
       "ok": true,
       "items": 30,
-      "tries": 1
+      "tries": 3
     },
     {
       "name": "华尔街见闻",
       "ok": true,
       "items": 10,
-      "tries": 1
+      "tries": 2
     },
     {
       "name": "澎湃新闻",
       "ok": true,
       "items": 20,
-      "tries": 1
+      "tries": 3
     },
     {
       "name": "B站",
-      "ok": true,
-      "items": 30,
-      "tries": 1
+      "ok": false,
+      "items": 0,
+      "tries": 3,
+      "err": "HTTP 500"
     },
     {
       "name": "财联社",
       "ok": true,
       "items": 13,
-      "tries": 1
+      "tries": 3
     },
     {
       "name": "凤凰网",
-      "ok": true,
-      "items": 12,
-      "tries": 1
+      "ok": false,
+      "items": 0,
+      "tries": 3,
+      "err": "HTTP 500"
     },
     {
       "name": "贴吧",
-      "ok": true,
-      "items": 30,
-      "tries": 1
+      "ok": false,
+      "items": 0,
+      "tries": 3,
+      "err": "HTTP 500"
     },
     {
       "name": "微博",
@@ -65,23 +68,27 @@
       "name": "知乎",
       "ok": true,
       "items": 20,
-      "tries": 1
+      "tries": 2
     }
   ],
-  "failed": [],
-  "hotTotal": 255,
-  "matched": 47,
+  "failed": [
+    "B站",
+    "凤凰网",
+    "贴吧"
+  ],
+  "hotTotal": 183,
+  "matched": 28,
   "groups": [
-    "中国:15",
-    "华为:7",
-    "东亚:5",
+    "中国:6",
+    "DeepSeek:6",
+    "芯片:5",
+    "英伟达:4",
     "北美:3",
-    "芯片:3",
-    "光伏:2",
-    "英伟达:2",
-    "Claude:2",
-    "OpenAI:2",
-    "DeepSeek:2"
+    "华为:2",
+    "苹果:1",
+    "光伏:1",
+    "比亚迪:1",
+    "Claude:1"
   ],
   "pushed": {
     "ok": 2,
