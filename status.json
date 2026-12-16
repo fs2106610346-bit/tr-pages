@@ -1,94 +1,96 @@
 {
-  "time": "2026-12-15T00:00:24.907Z",
+  "time": "2026-12-16T00:00:25.687Z",
   "platforms": [
     {
       "name": "今日头条",
-      "ok": true,
-      "items": 30,
-      "tries": 3
-    },
-    {
-      "name": "百度",
-      "ok": true,
-      "items": 30,
-      "tries": 3
-    },
-    {
-      "name": "华尔街见闻",
-      "ok": true,
-      "items": 10,
-      "tries": 2
-    },
-    {
-      "name": "澎湃新闻",
-      "ok": true,
-      "items": 20,
-      "tries": 3
-    },
-    {
-      "name": "B站",
       "ok": false,
       "items": 0,
       "tries": 3,
       "err": "HTTP 500"
+    },
+    {
+      "name": "百度",
+      "ok": false,
+      "items": 0,
+      "tries": 3,
+      "err": "HTTP 500"
+    },
+    {
+      "name": "华尔街见闻",
+      "ok": false,
+      "items": 0,
+      "tries": 3,
+      "err": "HTTP 500"
+    },
+    {
+      "name": "澎湃新闻",
+      "ok": false,
+      "items": 0,
+      "tries": 3,
+      "err": "HTTP 500"
+    },
+    {
+      "name": "B站",
+      "ok": true,
+      "items": 30,
+      "tries": 1
     },
     {
       "name": "财联社",
       "ok": true,
       "items": 13,
-      "tries": 3
+      "tries": 1
     },
     {
       "name": "凤凰网",
-      "ok": false,
-      "items": 0,
-      "tries": 3,
-      "err": "HTTP 500"
+      "ok": true,
+      "items": 12,
+      "tries": 1
     },
     {
       "name": "贴吧",
-      "ok": false,
-      "items": 0,
-      "tries": 3,
-      "err": "HTTP 500"
+      "ok": true,
+      "items": 30,
+      "tries": 1
     },
     {
       "name": "微博",
       "ok": true,
       "items": 30,
-      "tries": 1
+      "tries": 2
     },
     {
       "name": "抖音",
       "ok": true,
       "items": 30,
-      "tries": 1
+      "tries": 3
     },
     {
       "name": "知乎",
       "ok": true,
       "items": 20,
-      "tries": 2
+      "tries": 3
     }
   ],
   "failed": [
-    "B站",
-    "凤凰网",
-    "贴吧"
+    "今日头条",
+    "百度",
+    "华尔街见闻",
+    "澎湃新闻"
   ],
-  "hotTotal": 183,
-  "matched": 28,
+  "hotTotal": 165,
+  "matched": 30,
   "groups": [
     "中国:6",
-    "DeepSeek:6",
-    "芯片:5",
-    "英伟达:4",
-    "北美:3",
-    "华为:2",
-    "苹果:1",
-    "光伏:1",
-    "比亚迪:1",
-    "Claude:1"
+    "OpenAI:5",
+    "北美:5",
+    "英伟达:3",
+    "东亚:3",
+    "特斯拉:3",
+    "航天:2",
+    "DeepSeek:2",
+    "芯片:2",
+    "字节跳动:2"
   ],
   "pushed": {
     "ok": 2,
