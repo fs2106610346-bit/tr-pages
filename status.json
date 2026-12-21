@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-20T00:00:22.664Z",
+  "time": "2026-12-21T00:00:22.673Z",
   "platforms": [
     {
       "name": "今日头条",
@@ -15,9 +15,10 @@
     },
     {
       "name": "华尔街见闻",
-      "ok": true,
-      "items": 10,
-      "tries": 1
+      "ok": false,
+      "items": 0,
+      "tries": 3,
+      "err": "HTTP 500"
     },
     {
       "name": "澎湃新闻",
@@ -45,15 +46,17 @@
     },
     {
       "name": "贴吧",
-      "ok": true,
-      "items": 30,
-      "tries": 1
+      "ok": false,
+      "items": 0,
+      "tries": 3,
+      "err": "HTTP 500"
     },
     {
       "name": "微博",
-      "ok": true,
-      "items": 30,
-      "tries": 1
+      "ok": false,
+      "items": 0,
+      "tries": 3,
+      "err": "HTTP 500"
     },
     {
       "name": "抖音",
@@ -64,29 +67,30 @@
     },
     {
       "name": "知乎",
-      "ok": false,
-      "items": 0,
-      "tries": 3,
-      "err": "HTTP 500"
+      "ok": true,
+      "items": 20,
+      "tries": 1
     }
   ],
   "failed": [
-    "抖音",
-    "知乎"
+    "华尔街见闻",
+    "贴吧",
+    "微博",
+    "抖音"
   ],
-  "hotTotal": 205,
-  "matched": 43,
+  "hotTotal": 155,
+  "matched": 15,
   "groups": [
-    "东亚:17",
-    "中国:12",
-    "北美:7",
-    "Claude:3",
-    "俄罗斯:2",
-    "腾讯:2",
-    "DeepSeek:2",
-    "芯片:2",
-    "光伏:1",
-    "谷歌:1"
+    "中国:4",
+    "东亚:4",
+    "北美:1",
+    "华为:1",
+    "芯片:1",
+    "Claude:1",
+    "胖东来:1",
+    "西欧:1",
+    "三体/流浪地球:1",
+    "俄罗斯:1"
   ],
   "pushed": {
     "ok": 1,
