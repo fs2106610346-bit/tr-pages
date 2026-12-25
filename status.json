@@ -1,57 +1,57 @@
 {
-  "time": "2026-12-24T00:00:25.497Z",
+  "time": "2026-12-25T00:00:25.496Z",
   "platforms": [
     {
       "name": "今日头条",
-      "ok": true,
-      "items": 30,
-      "tries": 3
+      "ok": false,
+      "items": 0,
+      "tries": 3,
+      "err": "HTTP 500"
     },
     {
       "name": "百度",
-      "ok": true,
-      "items": 30,
-      "tries": 3
+      "ok": false,
+      "items": 0,
+      "tries": 3,
+      "err": "HTTP 500"
     },
     {
       "name": "华尔街见闻",
-      "ok": true,
-      "items": 10,
-      "tries": 3
+      "ok": false,
+      "items": 0,
+      "tries": 3,
+      "err": "HTTP 500"
     },
     {
       "name": "澎湃新闻",
-      "ok": true,
-      "items": 20,
-      "tries": 3
+      "ok": false,
+      "items": 0,
+      "tries": 3,
+      "err": "HTTP 500"
     },
     {
       "name": "B站",
-      "ok": false,
-      "items": 0,
-      "tries": 3,
-      "err": "HTTP 500"
+      "ok": true,
+      "items": 30,
+      "tries": 1
     },
     {
       "name": "财联社",
-      "ok": false,
-      "items": 0,
-      "tries": 3,
-      "err": "HTTP 500"
+      "ok": true,
+      "items": 13,
+      "tries": 1
     },
     {
       "name": "凤凰网",
-      "ok": false,
-      "items": 0,
-      "tries": 3,
-      "err": "HTTP 500"
+      "ok": true,
+      "items": 12,
+      "tries": 1
     },
     {
       "name": "贴吧",
-      "ok": false,
-      "items": 0,
-      "tries": 3,
-      "err": "HTTP 500"
+      "ok": true,
+      "items": 30,
+      "tries": 1
     },
     {
       "name": "微博",
@@ -63,38 +63,38 @@
       "name": "抖音",
       "ok": true,
       "items": 30,
-      "tries": 1
+      "tries": 2
     },
     {
       "name": "知乎",
       "ok": true,
       "items": 20,
-      "tries": 1
+      "tries": 3
     }
   ],
   "failed": [
-    "B站",
-    "财联社",
-    "凤凰网",
-    "贴吧"
+    "今日头条",
+    "百度",
+    "华尔街见闻",
+    "澎湃新闻"
   ],
-  "hotTotal": 170,
-  "matched": 29,
+  "hotTotal": 165,
+  "matched": 30,
   "groups": [
-    "芯片:8",
-    "北美:6",
-    "中国:4",
-    "Claude:3",
-    "东亚:3",
-    "腾讯:2",
-    "光伏:1",
-    "京东:1",
-    "俄罗斯:1",
-    "英伟达:1"
+    "芯片:9",
+    "中国:6",
+    "东亚:4",
+    "北美:3",
+    "Claude:2",
+    "自动驾驶:2",
+    "俄罗斯:2",
+    "字节跳动:2",
+    "西欧:1",
+    "谷歌:1"
   ],
   "pushed": {
-    "ok": 2,
-    "total": 2
+    "ok": 1,
+    "total": 1
   },
   "pages": {
     "ok": true
