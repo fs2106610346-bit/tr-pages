@@ -1,91 +1,100 @@
 {
-  "time": "2026-12-26T00:00:27.683Z",
+  "time": "2026-12-27T00:00:23.652Z",
   "platforms": [
     {
       "name": "今日头条",
       "ok": true,
       "items": 30,
-      "tries": 3
+      "tries": 1
     },
     {
       "name": "百度",
-      "ok": true,
-      "items": 30,
-      "tries": 3
+      "ok": false,
+      "items": 0,
+      "tries": 3,
+      "err": "HTTP 500"
     },
     {
       "name": "华尔街见闻",
-      "ok": true,
-      "items": 10,
-      "tries": 3
+      "ok": false,
+      "items": 0,
+      "tries": 3,
+      "err": "HTTP 500"
     },
     {
       "name": "澎湃新闻",
       "ok": true,
       "items": 20,
-      "tries": 3
+      "tries": 1
     },
     {
       "name": "B站",
       "ok": true,
       "items": 30,
-      "tries": 3
+      "tries": 2
     },
     {
       "name": "财联社",
       "ok": true,
       "items": 13,
-      "tries": 3
+      "tries": 1
     },
     {
       "name": "凤凰网",
-      "ok": true,
-      "items": 12,
-      "tries": 3
+      "ok": false,
+      "items": 0,
+      "tries": 3,
+      "err": "HTTP 500"
     },
     {
       "name": "贴吧",
-      "ok": true,
-      "items": 30,
-      "tries": 3
+      "ok": false,
+      "items": 0,
+      "tries": 3,
+      "err": "HTTP 500"
     },
     {
       "name": "微博",
       "ok": true,
       "items": 30,
-      "tries": 3
+      "tries": 1
     },
     {
       "name": "抖音",
       "ok": true,
       "items": 30,
-      "tries": 3
+      "tries": 1
     },
     {
       "name": "知乎",
       "ok": true,
       "items": 20,
-      "tries": 3
+      "tries": 2
     }
   ],
-  "failed": [],
-  "hotTotal": 255,
-  "matched": 34,
+  "failed": [
+    "百度",
+    "华尔街见闻",
+    "凤凰网",
+    "贴吧"
+  ],
+  "hotTotal": 173,
+  "matched": 20,
   "groups": [
-    "中国:12",
-    "特斯拉:6",
-    "北美:6",
-    "芯片:5",
-    "俄罗斯:3",
+    "中国:4",
+    "北美:4",
+    "Claude:3",
     "东亚:3",
-    "Claude:2",
-    "英伟达:1",
+    "特斯拉:2",
     "航天:1",
-    "自动驾驶:1"
+    "西欧:1",
+    "OpenAI:1",
+    "俄罗斯:1",
+    "DeepSeek:1"
   ],
   "pushed": {
-    "ok": 2,
-    "total": 2
+    "ok": 1,
+    "total": 1
   },
   "pages": {
     "ok": true
